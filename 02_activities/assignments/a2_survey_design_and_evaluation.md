@@ -40,30 +40,44 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `3`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this survey is to examine the relationship between age and music taste, with a specific focus on preferences for popular music.
+The study aims to understand how music preferences differ across age groups and whether individuals’ perceptions of popular music change over time. 
+The results will contribute to an academic research paper on age-related patterns in music consumption.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+The target population consists of adults aged 18 and older living in Canada. 
+The sampling frame will be a list of registered participants from an online research panel that includes demographic information such as age.
+The primary sampling units are age groups (e.g., 18–29, 30–44, 45–59, 60+), which are used as strata to ensure adequate representation across different ages. 
+The sampling units and observational units are individual respondents, as each participant directly provides survey responses.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. What is your age group?
+   ☐ 18–29 ☐ 30–44 ☐ 45–59 ☐ 60+
+
+2. How often do you listen to music?
+   ☐ Daily ☐ Several times a week ☐ Once a week ☐ Less than once a week
+
+3. How often do you listen to currently popular music?
+   ☐ Very often ☐ Often ☐ Sometimes ☐ Rarely ☐ Never
+
+4. Which genres of music do you listen to most frequently? (Select up to three)
+   ☐ Pop ☐ Rock ☐ Hip-hop/Rap ☐ Electronic ☐ Jazz ☐ Classical ☐ Other
+
+5. How strongly do you agree with the following statement:
+   “Popular music today reflects my personal taste.”
+   ☐ Strongly agree ☐ Agree ☐ Neutral ☐ Disagree ☐ Strongly disagree
+
+6. Compared to when you were younger, how has your interest in popular music changed?
+   ☐ Increased ☐ Stayed the same ☐ Decreased ☐ Not applicable
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +85,46 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type:
+The 2018 General Social Survey (Cycle 33) used a stratified, multistage probability sampling design. 
+Households were selected using random digit dialing and area-based sampling methods, followed by the random selection of one individual within each household.
+
+2. Sample size:
+Approximately 20,000 respondents completed the survey.
+
+3. Target population:
+The target population consists of non-institutionalized Canadians aged 15 years and older living in the ten provinces.
+
+4. Sampling frame:
+The sampling frame was based on a combination of telephone sampling frames and geographic area frames maintained by Statistics Canada.
+
+5. Survey mode(s):
+Data were collected using computer-assisted telephone interviewing (CATI).
+
+6. Timeline:
+Data collection took place throughout 2018.
+
+7. Response rate:
+The overall response rate was approximately 52%.
+
+8. Weights:
+Survey weights were provided to account for unequal probabilities of selection, non-response, and to ensure representativeness at the population level.
+
+9. Data processing:
+Statistics Canada applied standard processing procedures, including validation checks and consistency edits.
+
+10. Cleaning and imputation:
+Missing or inconsistent responses were handled using established imputation methods, depending on the variable.
+
+11. Sources of error:
+Potential sources of error include sampling error, non-response bias, recall bias, and measurement error.
+
+12. Limitations and known biases:
+As a telephone-based survey, the GSS may underrepresent individuals without consistent phone access. Self-reported responses may also be subject to social desirability bias.
+
+13. Link to Documentation:
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=124944
+
 ```
 
 ## Rubric
